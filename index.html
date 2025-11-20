@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculadora</title>
+</head>
+<body>
+    <h1>Calculadora da funçao afim e funçao quadratica</h1>
+    <h2>Funçao Afim (f(x) = ax + b)</h2>
+    <form method="POST">
+        a: <input type="number" step="any" name="a" required><br><br>
+        b: <input type="number" step="any" name="b" required><br><br>
+        x: <input type="number" step="any" name="x" required><br><br>
+        <button type="submit" name="calc_afim">calcular afim</button>
+
+
+    </form>
+
+    {% if resultado_afim is not none %}
+        <p><strong>Resultado Afim:</strong> {{ resultado_afim }}</p>
+    {% endif %}
+
+    <hr>
+    
+    <h2>funçao quadratica(f(x) = ax² + bx + c)</h2>
+    
+    <form method="POST">
+        a: <input type="number" step="any" name="a2" required><br><br>
+        b: <input type="number" step="any" name="b2" required><br><br>
+        c: <input type="number" step="any" name="c2" required><br><br>
+        x: <input type="number" step="any" name="x2" required><br><br>
+        <button type="submit" name="calc_quad">Calcular Quadrática</button>                     
+    </form>
+
+    {% if resultado_quadratica is not none %}
+        <p><strong>Resultado Quadrática:</strong> {{ resultado_quad }}</p>
+    {% endif %}
+    
+    <hr>
+
+    <h2>Area do Triangulo(b * h)/2</h2>
+
+    <form method="POST">
+        b: <input type="number" step="any" name="b" required><br><br>
+        h: <input type="number" step="any" name="h" required><br><br>
+        <button type="submit" name="area_triangulo">area_triangulo</button>
+    </form>
+
+    {% if area_triangulo is not none %}
+        <p><strong>Area do Triangulo</strong>{{ area_triangulo }} </p>
+    {% endif %}
+
+    <hr>
+
+    <h2>Area do quadrado(l**2)</h2>
+
+    <form method="POST">
+        l: <input type="number" step="any" name="l" required><br><br>
+        <button type="submit" name="area_quadrado">area_quadrado</button>
+    
+    </form>
+
+    {% if area_quadrado is not none %}
+        <p><strong>Area do quadrado</strong>{{ area_quadrado }}</p>
+        {% endif %}
+
+        <hr>
+
+        <h2>Area do retangulo ( b * h )</h2>
+    <form method="POST">
+        b: <input  type="number" step="any" name="b" required><br><br>
+        h: <input type="number" step="any" name="h" required><br><br>
+        <button type="submit" name="area_retangulo">area_retangulo</button>
+    </form>
+    
+    {% if area_retangulo is not none %}
+        <p><strong>Area do retangulo</strong>{{ area_retangulo }}</p>
+    {% endif %}
+    
+    <hr>
+
+</body>
+</html>
